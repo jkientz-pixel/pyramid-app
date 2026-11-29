@@ -9,15 +9,15 @@
     "predicted": 0.385
    },
    {
-    "actual": 0.48,
+    "actual": 0.481,
     "band": "40-50%",
-    "n": 1038,
+    "n": 1043,
     "predicted": 0.445
    },
    {
-    "actual": 0.627,
+    "actual": 0.628,
     "band": "50-60%",
-    "n": 402,
+    "n": 403,
     "predicted": 0.539
    },
    {
@@ -39,10 +39,10 @@
     "predicted": 0.808
    }
   ],
-  "hit": 0.514,
+  "hit": 0.515,
   "leagues": {
    "mls": {
-    "brier": 0.627,
+    "brier": 0.626,
     "cal": [
      {
       "actual": 0.367,
@@ -51,15 +51,15 @@
       "predicted": 0.385
      },
      {
-      "actual": 0.444,
+      "actual": 0.443,
       "band": "40-50%",
-      "n": 279,
-      "predicted": 0.447
+      "n": 280,
+      "predicted": 0.446
      },
      {
-      "actual": 0.586,
+      "actual": 0.59,
       "band": "50-60%",
-      "n": 116,
+      "n": 117,
       "predicted": 0.54
      },
      {
@@ -75,9 +75,9 @@
       "predicted": 0.721
      }
     ],
-    "hit": 0.474,
-    "logloss": 1.044,
-    "n": 508
+    "hit": 0.475,
+    "logloss": 1.043,
+    "n": 510
    },
    "mnp": {
     "brier": 0.605,
@@ -238,7 +238,7 @@
     "n": 375
    },
    "uslw": {
-    "brier": 0.605,
+    "brier": 0.594,
     "cal": [
      {
       "actual": 0.167,
@@ -247,10 +247,10 @@
       "predicted": 0.381
      },
      {
-      "actual": 0.412,
+      "actual": 0.474,
       "band": "40-50%",
-      "n": 34,
-      "predicted": 0.444
+      "n": 38,
+      "predicted": 0.445
      },
      {
       "actual": 0.875,
@@ -259,13 +259,13 @@
       "predicted": 0.535
      }
     ],
-    "hit": 0.458,
-    "logloss": 1.013,
-    "n": 48
+    "hit": 0.5,
+    "logloss": 0.996,
+    "n": 52
    }
   },
   "logloss": 1.021,
-  "n": 1855
+  "n": 1861
  },
  "baseline_brier": 0.667,
  "live": {
@@ -278,9 +278,9 @@
     "predicted": 0.384
    },
    {
-    "actual": 0.526,
+    "actual": 0.533,
     "band": "40-50%",
-    "n": 135,
+    "n": 137,
     "predicted": 0.447
    },
    {
@@ -308,10 +308,10 @@
     "predicted": 0.822
    }
   ],
-  "hit": 0.561,
+  "hit": 0.564,
   "leagues": {
    "mls": {
-    "brier": 0.618,
+    "brier": 0.616,
     "cal": [
      {
       "actual": 0.36,
@@ -320,10 +320,10 @@
       "predicted": 0.385
      },
      {
-      "actual": 0.5,
+      "actual": 0.512,
       "band": "40-50%",
-      "n": 78,
-      "predicted": 0.447
+      "n": 80,
+      "predicted": 0.446
      },
      {
       "actual": 0.647,
@@ -338,9 +338,9 @@
       "predicted": 0.64
      }
     ],
-    "hit": 0.496,
-    "logloss": 1.03,
-    "n": 121
+    "hit": 0.504,
+    "logloss": 1.028,
+    "n": 123
    },
    "nwsl": {
     "brier": 0.48,
@@ -451,13 +451,45 @@
     "n": 72
    }
   },
-  "logloss": 0.977,
-  "n": 262,
-  "pending": 5,
+  "logloss": 0.976,
+  "n": 264,
+  "pending": 3,
   "since": "2026-09-29T18:51Z",
   "void": 16
  },
  "recent": [
+  {
+   "frozen": "2026-11-27T10:55Z",
+   "lg": "mls",
+   "n1": "Philadelphia Union",
+   "n2": "New England Revolution",
+   "p": [
+    0.419,
+    0.2562,
+    0.3247
+   ],
+   "res": [
+    1,
+    0
+   ],
+   "start": "2026-11-28T21:30:00.000Z"
+  },
+  {
+   "frozen": "2026-11-27T10:55Z",
+   "lg": "mls",
+   "n1": "Houston Dynamo",
+   "n2": "San Jose Earthquakes",
+   "p": [
+    0.4294,
+    0.2553,
+    0.3153
+   ],
+   "res": [
+    3,
+    2
+   ],
+   "start": "2026-11-28T19:30:00.000Z"
+  },
   {
    "frozen": "2026-11-27T10:55Z",
    "lg": "mls",
@@ -1063,38 +1095,6 @@
    "res": [
     3,
     4
-   ],
-   "start": "2026-11-07T21:00:00.000Z"
-  },
-  {
-   "frozen": "2026-11-06T16:15Z",
-   "lg": "mls",
-   "n1": "DC United",
-   "n2": "NYCFC",
-   "p": [
-    0.4013,
-    0.2574,
-    0.3413
-   ],
-   "res": [
-    0,
-    1
-   ],
-   "start": "2026-11-07T21:00:00.000Z"
-  },
-  {
-   "frozen": "2026-11-06T16:15Z",
-   "lg": "mls",
-   "n1": "FC Cincinnati",
-   "n2": "Nashville SC",
-   "p": [
-    0.3207,
-    0.2558,
-    0.4235
-   ],
-   "res": [
-    0,
-    2
    ],
    "start": "2026-11-07T21:00:00.000Z"
   }
