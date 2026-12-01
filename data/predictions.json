@@ -5893,5 +5893,39 @@
 2,
 2
 ]
+},
+{
+"k":"mls:2026-12-03T00:00:new-england-revolution:philadelphia-union",
+"lg":"mls",
+"start":"2026-12-03T00:00:00.000Z",
+"id1":"new-england-revolution",
+"id2":"philadelphia-union",
+"n1":"New England Revolution",
+"n2":"Philadelphia Union",
+"r1":1911,
+"r2":1899,
+"p":[
+0.4549,
+0.2523,
+0.2928
+],
+"frozen":"2026-12-01T13:47Z"
+},
+{
+"k":"mls:2026-12-03T01:30:st-louis-city-sc:lafc",
+"lg":"mls",
+"start":"2026-12-03T01:30:00.000Z",
+"id1":"st-louis-city-sc",
+"id2":"lafc",
+"n1":"St. Louis City SC",
+"n2":"LAFC",
+"r1":1905,
+"r2":1892,
+"p":[
+0.4565,
+0.2521,
+0.2915
+],
+"frozen":"2026-12-01T13:47Z"
 }
 ]
