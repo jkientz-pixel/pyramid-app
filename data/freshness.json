@@ -3,12 +3,12 @@
   "apsl": {
    "source": "standings (apslsoccer.com)",
    "stale": null,
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   "mls": {
    "source": "official table (ESPN)",
    "stale": null,
-   "updated": "2026-11-30"
+   "updated": "2026-12-01"
   },
   "mnp": {
    "source": "results (ASA)",
