@@ -5956,5 +5956,22 @@
 3,
 1
 ]
+},
+{
+"k":"mls:2026-12-06T00:30:new-england-revolution:columbus-crew",
+"lg":"mls",
+"start":"2026-12-06T00:30:00.000Z",
+"id1":"new-england-revolution",
+"id2":"columbus-crew",
+"n1":"New England Revolution",
+"n2":"Columbus Crew",
+"r1":1911,
+"r2":1890,
+"p":[
+0.4686,
+0.2503,
+0.2811
+],
+"frozen":"2026-12-04T13:45Z"
 }
 ]
