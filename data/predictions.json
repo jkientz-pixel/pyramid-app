@@ -5973,5 +5973,39 @@
 0.2811
 ],
 "frozen":"2026-12-04T13:45Z"
+},
+{
+"k":"mls:2026-12-06T17:00:charlotte-fc:fc-cincinnati",
+"lg":"mls",
+"start":"2026-12-06T17:00:00.000Z",
+"id1":"charlotte-fc",
+"id2":"fc-cincinnati",
+"n1":"Charlotte FC",
+"n2":"FC Cincinnati",
+"r1":1907,
+"r2":1881,
+"p":[
+0.4761,
+0.2491,
+0.2748
+],
+"frozen":"2026-12-05T10:45Z"
+},
+{
+"k":"mls:2026-12-06T20:30:fc-dallas:st-louis-city-sc",
+"lg":"mls",
+"start":"2026-12-06T20:30:00.000Z",
+"id1":"fc-dallas",
+"id2":"st-louis-city-sc",
+"n1":"FC Dallas",
+"n2":"St. Louis City SC",
+"r1":1913,
+"r2":1905,
+"p":[
+0.4489,
+0.2531,
+0.298
+],
+"frozen":"2026-12-05T10:45Z"
 }
 ]
