@@ -6007,5 +6007,22 @@
 0.298
 ],
 "frozen":"2026-12-05T10:45Z"
+},
+{
+"k":"mls:2026-12-06T23:30:vancouver-whitecaps:san-jose-earthquakes",
+"lg":"mls",
+"start":"2026-12-06T23:30:00.000Z",
+"id1":"vancouver-whitecaps",
+"id2":"san-jose-earthquakes",
+"n1":"Vancouver Whitecaps",
+"n2":"San Jose Earthquakes",
+"r1":1938,
+"r2":1899,
+"p":[
+0.4959,
+0.2455,
+0.2586
+],
+"frozen":"2026-12-05T13:47Z"
 }
 ]
