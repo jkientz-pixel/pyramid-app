@@ -6040,5 +6040,22 @@
 4,
 2
 ]
+},
+{
+"k":"mls:2026-12-12T23:30:new-england-revolution:charlotte-fc",
+"lg":"mls",
+"start":"2026-12-12T23:30:00.000Z",
+"id1":"new-england-revolution",
+"id2":"charlotte-fc",
+"n1":"New England Revolution",
+"n2":"Charlotte FC",
+"r1":1911,
+"r2":1907,
+"p":[
+0.4429,
+0.2538,
+0.3033
+],
+"frozen":"2026-12-11T13:46Z"
 }
 ]
