@@ -6057,5 +6057,22 @@
 0.3033
 ],
 "frozen":"2026-12-11T13:46Z"
+},
+{
+"k":"mls:2026-12-13T02:00:vancouver-whitecaps:st-louis-city-sc",
+"lg":"mls",
+"start":"2026-12-13T02:00:00.000Z",
+"id1":"vancouver-whitecaps",
+"id2":"st-louis-city-sc",
+"n1":"Vancouver Whitecaps",
+"n2":"St. Louis City SC",
+"r1":1938,
+"r2":1905,
+"p":[
+0.4868,
+0.2472,
+0.266
+],
+"frozen":"2026-12-11T18:19Z"
 }
 ]
