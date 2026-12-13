@@ -3,21 +3,21 @@
   "brier": 0.611,
   "cal": [
    {
-    "actual": 0.42,
+    "actual": 0.417,
     "band": "30-40%",
-    "n": 312,
+    "n": 314,
     "predicted": 0.385
    },
    {
     "actual": 0.481,
     "band": "40-50%",
-    "n": 1048,
+    "n": 1050,
     "predicted": 0.445
    },
    {
-    "actual": 0.628,
+    "actual": 0.629,
     "band": "50-60%",
-    "n": 406,
+    "n": 407,
     "predicted": 0.539
    },
    {
@@ -42,7 +42,7 @@
   "hit": 0.515,
   "leagues": {
    "mls": {
-    "brier": 0.626,
+    "brier": 0.625,
     "cal": [
      {
       "actual": 0.38,
@@ -51,15 +51,15 @@
       "predicted": 0.385
      },
      {
-      "actual": 0.442,
+      "actual": 0.444,
       "band": "40-50%",
-      "n": 285,
+      "n": 286,
       "predicted": 0.446
      },
      {
-      "actual": 0.592,
+      "actual": 0.595,
       "band": "50-60%",
-      "n": 120,
+      "n": 121,
       "predicted": 0.54
      },
      {
@@ -75,9 +75,9 @@
       "predicted": 0.721
      }
     ],
-    "hit": 0.477,
-    "logloss": 1.042,
-    "n": 520
+    "hit": 0.479,
+    "logloss": 1.041,
+    "n": 522
    },
    "mnp": {
     "brier": 0.605,
@@ -238,19 +238,19 @@
     "n": 375
    },
    "uslw": {
-    "brier": 0.594,
+    "brier": 0.603,
     "cal": [
      {
-      "actual": 0.167,
+      "actual": 0.125,
       "band": "30-40%",
-      "n": 6,
-      "predicted": 0.381
+      "n": 8,
+      "predicted": 0.382
      },
      {
-      "actual": 0.474,
+      "actual": 0.462,
       "band": "40-50%",
-      "n": 38,
-      "predicted": 0.445
+      "n": 39,
+      "predicted": 0.444
      },
      {
       "actual": 0.875,
@@ -259,17 +259,17 @@
       "predicted": 0.535
      }
     ],
-    "hit": 0.5,
-    "logloss": 0.996,
-    "n": 52
+    "hit": 0.473,
+    "logloss": 1.01,
+    "n": 55
    }
   },
   "logloss": 1.021,
-  "n": 1871
+  "n": 1876
  },
  "baseline_brier": 0.667,
  "live": {
-  "brier": 0.577,
+  "brier": 0.576,
   "cal": [
    {
     "actual": 0.38,
@@ -278,9 +278,9 @@
     "predicted": 0.385
    },
    {
-    "actual": 0.548,
+    "actual": 0.554,
     "band": "40-50%",
-    "n": 146,
+    "n": 148,
     "predicted": 0.447
    },
    {
@@ -308,10 +308,10 @@
     "predicted": 0.822
    }
   ],
-  "hit": 0.569,
+  "hit": 0.572,
   "leagues": {
    "mls": {
-    "brier": 0.611,
+    "brier": 0.608,
     "cal": [
      {
       "actual": 0.346,
@@ -320,9 +320,9 @@
       "predicted": 0.386
      },
      {
-      "actual": 0.539,
+      "actual": 0.549,
       "band": "40-50%",
-      "n": 89,
+      "n": 91,
       "predicted": 0.447
      },
      {
@@ -338,9 +338,9 @@
       "predicted": 0.64
      }
     ],
-    "hit": 0.519,
-    "logloss": 1.019,
-    "n": 133
+    "hit": 0.526,
+    "logloss": 1.016,
+    "n": 135
    },
    "nwsl": {
     "brier": 0.48,
@@ -451,13 +451,45 @@
     "n": 72
    }
   },
-  "logloss": 0.974,
-  "n": 274,
-  "pending": 2,
+  "logloss": 0.972,
+  "n": 276,
+  "pending": 0,
   "since": "2026-09-29T18:51Z",
   "void": 16
  },
  "recent": [
+  {
+   "frozen": "2026-12-11T18:19Z",
+   "lg": "mls",
+   "n1": "Vancouver Whitecaps",
+   "n2": "St. Louis City SC",
+   "p": [
+    0.4868,
+    0.2472,
+    0.266
+   ],
+   "res": [
+    2,
+    0
+   ],
+   "start": "2026-12-13T02:00:00.000Z"
+  },
+  {
+   "frozen": "2026-12-11T13:46Z",
+   "lg": "mls",
+   "n1": "New England Revolution",
+   "n2": "Charlotte FC",
+   "p": [
+    0.4429,
+    0.2538,
+    0.3033
+   ],
+   "res": [
+    2,
+    0
+   ],
+   "start": "2026-12-12T23:30:00.000Z"
+  },
   {
    "frozen": "2026-12-05T13:47Z",
    "lg": "mls",
@@ -1065,38 +1097,6 @@
     0
    ],
    "start": "2026-11-08T02:30:00.000Z"
-  },
-  {
-   "frozen": "2026-11-06T16:15Z",
-   "lg": "usl1",
-   "n1": "Athletic Club Boise",
-   "n2": "Chattanooga Red Wolves",
-   "p": [
-    0.6256,
-    0.2096,
-    0.1647
-   ],
-   "res": [
-    1,
-    0
-   ],
-   "start": "2026-11-08T02:00:00.000Z"
-  },
-  {
-   "frozen": "2026-11-06T16:15Z",
-   "lg": "uslc",
-   "n1": "Charleston Battery",
-   "n2": "Hartford Athletic",
-   "p": [
-    0.5035,
-    0.244,
-    0.2525
-   ],
-   "res": [
-    3,
-    3
-   ],
-   "start": "2026-11-08T00:30:00.000Z"
   }
  ]
 }
