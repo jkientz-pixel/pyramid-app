@@ -3,7 +3,7 @@
   "apsl": {
    "source": "standings (apslsoccer.com)",
    "stale": null,
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   "mls": {
    "source": "official table (ESPN)",
@@ -53,7 +53,7 @@
   "upsl": {
    "source": "standings (upsl.com)",
    "stale": null,
-   "updated": "2026-12-16"
+   "updated": "2026-12-17"
   },
   "usl1": {
    "source": "results (ASA)",
